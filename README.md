@@ -171,3 +171,9 @@ Saitama, Japan
 
 > **“From this foundation, the living OS was born.”**
 
+
+## Index
+
+This repository is a single-document package — its complete document is this `README.md` itself, read top to bottom.
+
+*Companion images: `D30B2F96-FF1F-40EE-9477-81A2FAC32DAF.png`.*
